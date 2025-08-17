@@ -1,0 +1,63 @@
+
+/* General popup styling */
+body {
+  font-family: "Segoe UI", Roboto, sans-serif;
+  background: linear-gradient(135deg, #ffffff, #f3f6fa);
+  margin: 16px;
+  width: 240px;
+  text-align: center;
+  color: #1a1a1a;
+}
+
+/* Heading */
+h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 14px;
+  color: #202124;
+}
+
+/* Input */
+input {
+  width: 90px;
+  padding: 8px;
+  font-size: 15px;
+  border: 1px solid #d0d7de;
+  border-radius: 8px;
+  outline: none;
+  text-align: center;
+  margin-bottom: 14px;
+  background: #ffffff;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+input:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 6px rgba(74, 144, 226, 0.35);
+}
+
+/* Button */
+button {
+  display: block;
+  margin: 0 auto;
+  padding: 8px 18px;
+  background: linear-gradient(135deg, #4a90e2, #357abd);
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.25s ease;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.12);
+}
+
+button:hover {
+  background: linear-gradient(135deg, #357abd, #2d65a5);
+  transform: translateY(-2px);
+}
+
+button:active {
+  background: #2d65a5;
+  transform: translateY(0);
+}
